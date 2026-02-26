@@ -1,0 +1,8 @@
+.streamlit/secrets.toml
+.streamlit/cache/
+gee_venv
+.env
+_pycache_
+*.pyc
+*.logs
+
